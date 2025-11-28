@@ -6,3 +6,4 @@ joblib
 requests
 scikit-learn
 gunicorn
+urllib3
